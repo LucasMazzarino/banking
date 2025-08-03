@@ -6,7 +6,6 @@ import lombok.Setter;
 @Getter
 @Setter
 public class ClienteRequestDto {
-    // Campos heredados de Persona
     private String nombre;
     private String genero;
     private Integer edad;
